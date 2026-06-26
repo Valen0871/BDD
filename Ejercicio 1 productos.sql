@@ -1,0 +1,1 @@
+SELECT categoria, COUNT(*) AS Cantidad FROM productos GROUP BY categoria;
